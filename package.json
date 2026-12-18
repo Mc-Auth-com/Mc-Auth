@@ -55,7 +55,7 @@
     "npm": ">=10.0.0"
   },
   "dependencies": {
-    "@spraxdev/node-commons": "github:SpraxDev/Node-Commons#9794dd854e81a8bea792a447869157d03e4d6d9e",
+    "@spraxdev/node-commons": "github:SpraxDev/Node-Commons#e5d74004625dde92750a66e7c6c58cea0fa5373a",
     "connect-pg-simple": "^10.0.0",
     "cookie-parser": "^1.4.7",
     "ejs": "^5.0.2",
@@ -63,18 +63,18 @@
     "express": "^4.22.3",
     "express-session": "^1.19.0",
     "jsonwebtoken": "^9.0.3",
-    "minecraft-api-client": "github:SpraxDev/Node-Minecraft-API-Client#7057115dfb19c7a47e04110d8b510e0df5a17283",
+    "minecraft-api-client": "github:SpraxDev/Node-Minecraft-API-Client#d7f4942757ed9ff78956ebd16f42bbf1807b803c",
     "moment": "^2.31.0",
     "morgan": "^1.12.1",
     "node-cache": "^5.1.2",
-    "nodemailer": "^10.3.1",
+    "nodemailer": "^10.6.7",
     "pg": "^8.23.1",
-    "rate-limiter-flexible": "^11.2.3",
+    "rate-limiter-flexible": "^11.8.0",
     "rotating-file-stream": "^3.2.10",
-    "sharp": "^0.35.5"
+    "sharp": "^0.35.6"
   },
   "devDependencies": {
-    "@tsconfig/node24": "^24.0.5",
+    "@tsconfig/node24": "^24.0.6",
     "@types/connect-pg-simple": "^7.0.3",
     "@types/cookie-parser": "^1.4.10",
     "@types/ejs": "^3.1.5",
@@ -83,7 +83,7 @@
     "@types/jest": "^30.0.0",
     "@types/jsonwebtoken": "^9.0.10",
     "@types/morgan": "^1.9.10",
-    "@types/node": "^24.19.2",
+    "@types/node": "^24.19.5",
     "@types/nodemailer": "^8.0.2",
     "@types/pg": "^8.23.1",
     "@types/request": "^2.48.13",
