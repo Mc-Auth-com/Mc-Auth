@@ -70,7 +70,7 @@
     "nodemailer": "^10.6.7",
     "pg": "^8.23.1",
     "rate-limiter-flexible": "^11.8.0",
-    "rotating-file-stream": "^3.2.10",
+    "rotating-file-stream": "^4.0.0",
     "sharp": "^0.35.6"
   },
   "devDependencies": {
