@@ -69,7 +69,7 @@
     "node-cache": "^5.1.2",
     "nodemailer": "^10.6.7",
     "pg": "^8.23.1",
-    "rate-limiter-flexible": "^11.8.0",
+    "rate-limiter-flexible": "^11.9.0",
     "rotating-file-stream": "^3.2.10",
     "sharp": "^0.35.6"
   },
