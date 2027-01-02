@@ -58,7 +58,7 @@ export default class DemoAuthorizationRoutes {
                   // Authentication was successful!!
 
                   // fetch the Minecraft profile
-                  getHttpClient().get(getPageGenerator().globals.url.base + '/api/v2/profile', {
+                  return getHttpClient().get(getPageGenerator().globals.url.base + '/api/v2/profile', {
                     headers: {
                       Accept: 'application/json',
                       Authorization: `Bearer ${responseBody.access_token}`
