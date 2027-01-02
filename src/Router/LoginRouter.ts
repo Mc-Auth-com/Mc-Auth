@@ -22,10 +22,10 @@ export default class LoginRouter {
         post: () => {
           const username: string | undefined = req.body.username,
               keepLoggedIn: boolean = typeof req.body.keepLogin == 'string' && req.body.keepLogin == 'on';
-          let otp: string | undefined = req.body.otp; // valid otp may have up to 1 space: '### ###'
+          let otp: string | undefined = req.body.otp; // valid otp may contain spaces: '### ###'
 
           if (typeof username != 'string' || username.length > 16) return next(new ApiError(401, 'You have to provide a valid username', false, {body: req.body}));
-          if (typeof otp != 'string' || (otp = otp.replace(/ /, '')).length != 6 || !StringUtils.default.isNumeric(otp)) return next(new ApiError(401, 'Invalid One-Time-Password', false, {body: req.body}));
+          if (typeof otp != 'string' || (otp = otp.replaceAll(' ', '')).length != 6 || !StringUtils.default.isNumeric(otp)) return next(new ApiError(401, 'Invalid One-Time-Password', false, {body: req.body}));
 
           getMinecraftApi().getProfile(username)
               .then(async (profile: any /* FIXME: type */): Promise<void> => {
