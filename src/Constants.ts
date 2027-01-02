@@ -1,4 +1,5 @@
 import {type HttpClient, UndiciHttpClient, UserAgentGenerator} from '@spraxdev/node-commons/http';
+import Crypto from 'node:crypto';
 import Fs from 'node:fs';
 import MinecraftApi from 'minecraft-api-client';
 import Path from 'node:path';
@@ -71,7 +72,7 @@ export function getCfg(): ConfigFile<mcAuthCfg> {
 
         from: 'Mc-Auth <mc-auth@localhost>'
       },
-      secret: (() => require('node:crypto').randomBytes(1024).toString('base64')) as any
+      secret: (() => Crypto.randomBytes(1024).toString('base64')) as any
     });
   }
 
