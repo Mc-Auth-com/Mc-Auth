@@ -147,7 +147,7 @@ function main(): void {
       if (Fs.existsSync(unixSocketPath)) {
         let isRunning: boolean = false;
         let runningPID: number = -1;
-        if (!Fs.existsSync(unixSocketPIDPath) || !(isRunning = isProcessRunning(runningPID = parseInt(Fs.readFileSync(unixSocketPIDPath, 'utf-8'))))) {
+        if (!Fs.existsSync(unixSocketPIDPath) || !(isRunning = isProcessRunning(runningPID = Number.parseInt(Fs.readFileSync(unixSocketPIDPath, 'utf-8'))))) {
           Fs.unlinkSync(unixSocketPath);
         }
 
