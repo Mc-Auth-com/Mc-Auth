@@ -67,9 +67,9 @@
     "moment": "^2.31.0",
     "morgan": "^1.12.1",
     "node-cache": "^5.1.2",
-    "nodemailer": "^10.6.7",
+    "nodemailer": "^11.4.1",
     "pg": "^8.23.1",
-    "rate-limiter-flexible": "^11.8.0",
+    "rate-limiter-flexible": "^11.10.0",
     "rotating-file-stream": "^3.2.10",
     "sharp": "^0.35.6"
   },
@@ -88,8 +88,8 @@
     "@types/pg": "^8.23.1",
     "@types/request": "^2.48.13",
     "jest": "^30.5.2",
-    "nodemon": "^3.1.14",
-    "ts-jest": "^29.4.15",
+    "nodemon": "^3.1.15",
+    "ts-jest": "^29.4.16",
     "ts-node": "^10.9.2",
     "typescript": "^6.0.3"
   },
