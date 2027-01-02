@@ -1,5 +1,5 @@
 # syntax=docker/dockerfile:1
-FROM docker.io/node:24-alpine AS base
+FROM docker.io/node:26-alpine AS base
 
 RUN apk --no-cache -U upgrade && \
     npm i -g npm --update-notifier false && \

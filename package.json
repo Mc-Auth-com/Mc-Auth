@@ -51,7 +51,7 @@
     "podman:build:prod": "podman build --rm --pull --target prod --tag spraxdev/mc-auth:latest ."
   },
   "engines": {
-    "node": ">=24.0.0",
+    "node": ">=26.0.0",
     "npm": ">=10.0.0"
   },
   "dependencies": {
@@ -74,7 +74,7 @@
     "sharp": "^0.35.6"
   },
   "devDependencies": {
-    "@tsconfig/node24": "^24.0.6",
+    "@tsconfig/node26": "^26.0.2",
     "@types/connect-pg-simple": "^7.0.3",
     "@types/cookie-parser": "^1.4.10",
     "@types/ejs": "^3.1.5",
@@ -83,7 +83,7 @@
     "@types/jest": "^30.0.0",
     "@types/jsonwebtoken": "^9.0.10",
     "@types/morgan": "^1.9.10",
-    "@types/node": "^24.19.5",
+    "@types/node": "^26.6.12",
     "@types/nodemailer": "^8.0.2",
     "@types/pg": "^8.23.1",
     "@types/request": "^2.48.13",

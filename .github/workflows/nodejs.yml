@@ -15,7 +15,7 @@ jobs:
 
     strategy:
       matrix:
-        node-version: [ 24.x ]  # Oldest 'Active' version: https://nodejs.org/en/about/previous-releases#release-schedule
+        node-version: [ 26.x ]  # Oldest 'Active' version: https://nodejs.org/en/about/previous-releases#release-schedule
 
     steps:
       - uses: actions/checkout@v7
