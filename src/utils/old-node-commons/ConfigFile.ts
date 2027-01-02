@@ -1,5 +1,5 @@
-import Fs from 'fs';
-import Path from 'path';
+import Fs from 'node:fs';
+import Path from 'node:path';
 import {merge as DeepMerge} from 'ts-deepmerge';
 
 // TODO: We don't want to see #save() fail because the tmp file already exists (mode 'wx'), so we need to choose a different name

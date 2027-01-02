@@ -1,10 +1,10 @@
-import fs from 'fs';
+import fs from 'node:fs';
 import { getCfg } from '../src/Constants';
 
 describe('Test app version extraction from package.json', () => {
   test('Extracted from package.json', () => {
     jest.isolateModules(() => {
-      jest.doMock('fs', () => ({
+      jest.doMock('node:fs', () => ({
         readFileSync: () => '{ "version": "SemVer" }'
       }));
 
@@ -14,7 +14,7 @@ describe('Test app version extraction from package.json', () => {
 
   test('No version in package.json available', () => {
     jest.isolateModules(() => {
-      jest.doMock('fs', () => ({
+      jest.doMock('node:fs', () => ({
         readFileSync: () => '{}'
       }));
 

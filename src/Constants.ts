@@ -1,7 +1,7 @@
 import {type HttpClient, UndiciHttpClient, UserAgentGenerator} from '@spraxdev/node-commons/http';
-import Fs from 'fs';
+import Fs from 'node:fs';
 import MinecraftApi from 'minecraft-api-client';
-import Path from 'path';
+import Path from 'node:path';
 import { DynamicMailGenerator } from './DynamicMailGenerator';
 import { DynamicPageGenerator } from './DynamicPageGenerator';
 import { mcAuthCfg } from './global';
@@ -71,7 +71,7 @@ export function getCfg(): ConfigFile<mcAuthCfg> {
 
         from: 'Mc-Auth <mc-auth@localhost>'
       },
-      secret: (() => require('crypto').randomBytes(1024).toString('base64')) as any
+      secret: (() => require('node:crypto').randomBytes(1024).toString('base64')) as any
     });
   }
 

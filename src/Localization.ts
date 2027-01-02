@@ -1,8 +1,8 @@
 // TODO: Think of a new file structure for en.json. It needs to be easily translatable and contain info like 'de', 'de_DE', 'Deutsch'
 import {StringUtils} from '@spraxdev/node-commons';
-import {readdirSync, readFileSync, statSync} from 'fs';
+import {readdirSync, readFileSync, statSync} from 'node:fs';
 import moment, {Moment} from 'moment';
-import {join as joinPath} from 'path';
+import {join as joinPath} from 'node:path';
 
 import {ApiError} from './utils/ApiError';
 

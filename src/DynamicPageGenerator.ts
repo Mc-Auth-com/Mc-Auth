@@ -1,9 +1,9 @@
 import * as ejs from 'ejs';
 import * as express from 'express';
 import { SessionData } from 'express-session';
-import { readFileSync } from 'fs';
+import { readFileSync } from 'node:fs';
 import { Moment } from 'moment';
-import { join as joinPath } from 'path';
+import { join as joinPath } from 'node:path';
 import { getCfg } from './Constants';
 
 import { Grant, mcAuthAccount, OAuthApp } from './global';

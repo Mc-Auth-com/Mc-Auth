@@ -1,7 +1,7 @@
 import { StringUtils } from '@spraxdev/node-commons';
 import { Router } from 'express';
-import { readFileSync } from 'fs';
-import { join as joinPath } from 'path';
+import { readFileSync } from 'node:fs';
+import { join as joinPath } from 'node:path';
 import sharp from 'sharp';
 import { getPageGenerator } from '../Constants';
 import { db } from '../index';

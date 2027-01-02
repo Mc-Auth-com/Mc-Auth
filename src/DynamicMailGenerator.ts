@@ -1,5 +1,5 @@
-import { readFileSync } from 'fs';
-import { join as joinPath } from 'path';
+import { readFileSync } from 'node:fs';
+import { join as joinPath } from 'node:path';
 import { getPageGenerator } from './Constants';
 
 import { getLocalization } from './Localization';

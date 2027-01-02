@@ -1,6 +1,6 @@
-import Fs from 'fs';
-import { createServer, Server } from 'http';
-import Path from 'path';
+import Fs from 'node:fs';
+import { createServer, Server } from 'node:http';
+import Path from 'node:path';
 import * as rfs from 'rotating-file-stream';
 import { getCfg } from './Constants';
 import { mcAuthDbCfg } from './global';

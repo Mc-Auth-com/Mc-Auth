@@ -3,7 +3,7 @@ import cookieParser from 'cookie-parser';
 import express, { Express } from 'express';
 import expressSession from 'express-session';
 import morgan from 'morgan';
-import { join as joinPath } from 'path';
+import { join as joinPath } from 'node:path';
 
 import { dbCfg, webAccessLogStream } from '.';
 import { getCfg, getPageGenerator } from './Constants';
