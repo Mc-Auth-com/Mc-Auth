@@ -62,7 +62,7 @@ export default class AppEditRoutes {
                   let otp = req.body.deleteAppOTP;
 
                   if (typeof otp != 'string' ||
-                      !StringUtils.default.isNumeric(otp = otp.replace(/ /g, ''))) return next(new ApiError(400, 'Invalid One-Time-Password', false, {
+                      !StringUtils.default.isNumeric(otp = otp.replaceAll(' ', ''))) return next(new ApiError(400, 'Invalid One-Time-Password', false, {
                     appID: app.id,
                     otp
                   }));
